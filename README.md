@@ -2,7 +2,7 @@
 
 과학관의 흩어진 체험 예약 페이지를 10분마다 모아 앱에 전달합니다. 말로 물으면 예약을 찾아 답하는 AI 비서도 있습니다.
 
-충청남도교육청 과학교육원 장기현장실습 · 혼자 기획, 개발, 운영 · 2025.07 – 2026.01 · [포트폴리오에서 보기](https://hwangjaewon.vercel.app/work/cnse-works/) · [앱 저장소](https://github.com/wodnjs2020136144/ipp-reservation-app)
+충청남도교육청 과학교육원 장기현장실습 · 혼자 기획, 개발, 운영 · 2025.07 – 2026.01 · [포트폴리오에서 보기](https://hwangjaewon.vercel.app/work/cnse-works/) · [앱 저장소](https://github.com/pangjaewon/ipp-reservation-app)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
